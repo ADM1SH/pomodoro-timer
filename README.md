@@ -73,3 +73,24 @@ Developed by Adam Anwar. Designed for distraction-free terminal focus.
 ## License
 
 MIT License.
+
+
+## Support
+Submit issues, questions, or bug reports to the GitHub issue tracker:
+https://github.com/ADM1SH/pomodoro-timer/issues
+
+
+## Roadmap
+* [x] Core architecture and baseline implementation.
+* [x] Functional verification and test coverage.
+* [ ] Add sound notification via native terminal bell or system audio
+* [ ] Add persistent task logging to SQLite
+
+
+## Contributing
+Contributions are welcome.
+1. Fork the repository.
+2. Create a feature branch: `git checkout -b feature/improvement`.
+3. Commit your changes: `git commit -m "feat: enhance functionality"`.
+4. Push to the branch: `git push origin feature/improvement`.
+5. Open a Pull Request.
